@@ -59974,29 +59974,5 @@
   "ts": "2026-09-18T08:01:11.792816+00:00",
   "type": "news",
   "cluster_id": "c6daea9fa0743"
- },
- {
-  "title": "Japonya Merkez Bankası politika faizini 31 yılın en yüksek seviyesine çıkardı",
-  "link": "https://www.aa.com.tr/tr/ekonomi/japonya-merkez-bankasi-politika-faizini-31-yilin-en-yuksek-seviyesine-cikardi/4060730",
-  "source": "Anadolu Ajansı",
-  "summary_tr": "Japonya Merkez Bankası politika faizini %1,25'e yükselterek 31 yılın en yüksek seviyesine çıkardı.",
-  "metric": "BoJ faizi: %1,25 (31 yılın zirve)",
-  "lean": "neutral",
-  "score": 8,
-  "ts": "2026-09-18T07:01:11.025812+00:00",
-  "type": "news",
-  "cluster_id": "c8b2253fdf70b"
- },
- {
-  "title": "Japan’s central bank raises benchmark interest rate to 1.25%",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMFZVMzlCMTR3aWVFV2pMdW9NZHp0bFJqYnZDSHhOZVNFWlp4TFl0dHZRclFCd2V0UXY3UHptV2tzX3hRQTB5M2hYMkVMSFJOTDNSaHFmcTE3azZpbnhyMmU5bWl5Yl9RMmRKVXE3UGlQUXVmeUtwNURteENVOUxseGR0blp5bTdCM2d3Y0o5d0otd1BKZ25mZERvU05WWXc?oc=5",
-  "source": "AP",
-  "summary_tr": "Japonya Merkez Bankası politika faizini %1,25'e yükselterek 31 yılın en yüksek seviyesine çıkardı.",
-  "metric": "BoJ faizi: %1,25 (31 yılın zirve)",
-  "lean": "neutral",
-  "score": 8,
-  "ts": "2026-09-18T07:01:11.025812+00:00",
-  "type": "news",
-  "cluster_id": "ca1ca5ac173c0"
  }
 ]
