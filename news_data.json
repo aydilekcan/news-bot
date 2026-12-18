@@ -58378,53 +58378,5 @@
   "ts": "2026-09-19T04:01:03.936728+00:00",
   "type": "news",
   "cluster_id": "cce94be865ba1"
- },
- {
-  "title": "Vekilimin sağlığına saat başı bir asgari",
-  "link": "https://www.sozcu.com.tr/vekilimin-sagligina-saat-basi-bir-asgari-p359583",
-  "source": "Sözcü",
-  "summary_tr": "592 milletvekili ve yakınlarının sağlık giderleri yılın ilk 8 ayında 167 milyon 814 bin liraya ulaştı.",
-  "metric": "Milletvekili sağlık harcaması: 167.814 milyon TL (8 ay)",
-  "lean": "left",
-  "score": 6,
-  "ts": "2026-09-19T03:01:02.491303+00:00",
-  "type": "news",
-  "cluster_id": "c2919afa82eb8"
- },
- {
-  "title": "24 milyar dolar göz göre göre uçtu",
-  "link": "https://www.cumhuriyet.com.tr/yazarlar/isil-ozgenturk/24-milyar-dolar-goz-gore-gore-uctu-2538913",
-  "source": "Cumhuriyet",
-  "summary_tr": "Cumhuriyet, devlet kaynaklarından 24 milyar doların harcandığını ve yıllık bütçe açığının 130 milyar lirayı aştığını bildirdi.",
-  "metric": "Yıllık bütçe açığı 3.6 milyar lira -> 130 milyar lira aşan rakamlar",
-  "lean": "left",
-  "score": 7,
-  "ts": "2026-09-19T02:01:02.916671+00:00",
-  "type": "news",
-  "cluster_id": "c4180d74fd5ee"
- },
- {
-  "title": "1 litre yakıta 6 kilo buğday",
-  "link": "https://www.sozcu.com.tr/1-litre-yakita-6-kilo-bugday-p359582",
-  "source": "Sözcü",
-  "summary_tr": "Çiftçi tarım politikası ve akaryakıt zamlarından etkileniyor; hatalı politikalar nedeniyle üretim maliyetleri yükselmekte.",
-  "metric": "1 litre yakıt -> 6 kilo buğday karşılığı",
-  "lean": "left",
-  "score": 7,
-  "ts": "2026-09-19T02:01:02.916671+00:00",
-  "type": "news",
-  "cluster_id": "c965654699d4b"
- },
- {
-  "title": "Trump signs Russia sanctions bill into law",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMWZ3NVV2eHJuOEVQcDhZX3BVSnh2aWxQcE0wWERtWGc3MG9ZS3VmN1lqemJPNS1NbE1pU3RDTlR5TUIteF9hMVdNY2NITDU2N3lva3hWelYydUQ1Nm9xWUZZUHN3R29QeXR3VzhIdFNyOXJ6T1FLNlNEU3JIbUx3Q1ZCVWxHdnI4ZmhJVjFfd0s?oc=5",
-  "source": "Reuters",
-  "summary_tr": "Trump, Rusya'ya yönelik yaptırımlar yasasını imzaladı.",
-  "metric": "",
-  "lean": "neutral",
-  "score": 7,
-  "ts": "2026-09-19T02:01:02.916671+00:00",
-  "type": "news",
-  "cluster_id": "cce0eeab53928"
  }
 ]
