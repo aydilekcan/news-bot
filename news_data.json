@@ -53590,29 +53590,5 @@
   "ts": "2026-09-22T02:01:01.569221+00:00",
   "type": "news",
   "cluster_id": "c76a9487ca71e"
- },
- {
-  "title": "Motorin 100 lirayı gördü: Günlük yaşamı ve üretimi nasıl etkileyebilir?",
-  "link": "https://www.bbc.com/turkce/articles/c80463wg09d1o?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Türkçe",
-  "summary_tr": "Motorin litre fiyatı 17 Eylül'de yapılan zamla ilk kez 100 lirayı aştı ve üç haneli fiyata ulaştı. Gelişme sektörlerin günlük yaşamını ve üretim maliyetlerini doğrudan etkileyecek.",
-  "metric": "Motorin fiyatı 100 TL/litre üstüne çıktı",
-  "lean": "neutral",
-  "score": 8,
-  "ts": "2026-09-22T00:01:17.154613+00:00",
-  "type": "news",
-  "cluster_id": "c4b2ace8ed4e5"
- },
- {
-  "title": "EXCLUSIVE: US to open two new military bases in Greenland, sources say",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbTI3eU92Z3FoaElJN24tR3JUS1F2bFFoYUh6X3ItQjV4T0s1M0FiV0Z6dTB2aU1MX1pxamNJOVpUa0RvbkNVMnR5M0hCeEVsSGVMTlVZazhpOXRPcXB2ZDltTTZKSTRPSm8zNkFVelh2RUVyVHZPdTZJRlpmamxucjRaeGVuOFVmZlE2NmRUY0Z6Q0Q3N0Y1cHFabWZDVG1JM2F3?oc=5",
-  "source": "Reuters",
-  "summary_tr": "ABD, Grönland'da iki yeni askeri üs açacağını açıkladı. Hamle NATO'nun kuzey genişlemesi stratejisini ve Rusya-Çin cephesini etkileyebilir.",
-  "metric": "",
-  "lean": "neutral",
-  "score": 7,
-  "ts": "2026-09-22T00:01:17.154613+00:00",
-  "type": "news",
-  "cluster_id": "c2083a70efec3"
  }
 ]
