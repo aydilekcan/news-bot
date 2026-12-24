@@ -47470,53 +47470,5 @@
   "ts": "2026-09-25T06:01:37.092592+00:00",
   "type": "news",
   "cluster_id": "c218c2b515243"
- },
- {
-  "title": "Çin ve Avrupa kıskacı: Türk otomotivinde tehlike büyüyor",
-  "link": "https://www.dw.com/tr/çin-ve-avrupa-kıskacı-türk-otomotivinde-tehlike-büyüyor/a-79414984?maca=tur-rss-tur-all-1495-rdf",
-  "source": "DW Türkçe",
-  "summary_tr": "Türk otomotiv sektörü 2026 başından bu yana hem üretim hem ihracatta küçülüyor; Çin ve Avrupa rekabeti tehdit oluşturuyor.",
-  "metric": "",
-  "lean": "neutral",
-  "score": 7,
-  "ts": "2026-09-25T05:00:59.155104+00:00",
-  "type": "news",
-  "cluster_id": "c80ff7c903d4d"
- },
- {
-  "title": "Economist 'fon fiyaskosu'nu analiz etti: Türkiye statüsünü kaybedebilir",
-  "link": "https://www.diken.com.tr/economist-fon-fiyaskosunu-analiz-etti-turkiye-statusunu-kaybedebilir/?utm_source=rss&utm_medium=rss&utm_campaign=economist-fon-fiyaskosunu-analiz-etti-turkiye-statusunu-kaybedebilir",
-  "source": "Diken",
-  "summary_tr": "The Economist, Türkiye'nin fon statüsünü kaybedebileceği uyarısında bulundu.",
-  "metric": "",
-  "lean": "left",
-  "score": 6,
-  "ts": "2026-09-25T05:00:59.155104+00:00",
-  "type": "news",
-  "cluster_id": "cb2f8fa3cc296"
- },
- {
-  "title": "Netanyahu BM Genel Kurulu için geldiği New York’ta binlerce kişi tarafından protesto edildi",
-  "link": "https://www.aa.com.tr/tr/dunya/netanyahu-bm-genel-kurulu-icin-geldigi-new-york-ta-binlerce-kisi-tarafindan-protesto-edildi/4068707",
-  "source": "Anadolu Ajansı",
-  "summary_tr": "İsrail Başbakanı Netanyahu, BM Genel Kurulu'nda binlerce kişi tarafından Gazze'deki soykırım gerekçesiyle protesto edildi.",
-  "metric": "",
-  "lean": "neutral",
-  "score": 7,
-  "ts": "2026-09-25T04:01:00.064714+00:00",
-  "type": "news",
-  "cluster_id": "c05e7b1d28239"
- },
- {
-  "title": "Pezeşkiyan, ABD ile anlaşmaya istekli olduklarını söyledi",
-  "link": "https://www.trthaber.com/haber/dunya/pezeskiyan-abd-ile-anlasmaya-istekli-olduklarini-soyledi-958065.html",
-  "source": "TRT Haber",
-  "summary_tr": "İran Cumhurbaşkanı Pezeşkiyan, ABD ile müzakereye dayalı anlaşma yapma konusunda istekli olduklarını belirtti.",
-  "metric": "",
-  "lean": "neutral",
-  "score": 6,
-  "ts": "2026-09-25T04:01:00.064714+00:00",
-  "type": "news",
-  "cluster_id": "c7bc52a739d16"
  }
 ]
