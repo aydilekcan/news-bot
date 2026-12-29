@@ -38422,53 +38422,5 @@
   "ts": "2026-09-30T08:01:37.067655+00:00",
   "type": "data",
   "cluster_id": ""
- },
- {
-  "title": "Saymaz'a konuşan AKP'li Zeybekci kabul etti: Bilgisi olmadan Tera fonuna para yatırmış",
-  "link": "https://www.diken.com.tr/saymaza-konusan-akpli-zeybekci-kabul-etti-bilgisi-olmadan-tera-fonuna-para-yatirmis/?utm_source=rss&utm_medium=rss&utm_campaign=saymaza-konusan-akpli-zeybekci-kabul-etti-bilgisi-olmadan-tera-fonuna-para-yatirmis",
-  "source": "Diken",
-  "summary_tr": "AKP'li Zeybekci, bilgisi olmadan Tera fonuna para yatırdığını kabul etti; fon krizi soruşturmasına yeni bir isim eklendi.",
-  "metric": "",
-  "lean": "left",
-  "score": 8,
-  "ts": "2026-09-30T06:01:19.395280+00:00",
-  "type": "news",
-  "cluster_id": "stb6bac5a5d9"
- },
- {
-  "title": "Fon skandalında şok detay: Site aidatlarına da ulaşılamıyor",
-  "link": "https://www.sozcu.com.tr/fon-skandalinda-sok-detay-site-aidatlarina-da-ulasilamiyor-p364731",
-  "source": "Sözcü",
-  "summary_tr": "İstanbul'da 1200 dairelik bir sitede toplanan 28 milyon liralık aidat parasının fon skandalı kapsamında portföy fonuna yatırıldığı ortaya çıktı.",
-  "metric": "",
-  "lean": "left",
-  "score": 7,
-  "ts": "2026-09-30T06:01:19.395280+00:00",
-  "type": "news",
-  "cluster_id": "stb6bac5a5d9"
- },
- {
-  "title": "Euro, dolar karşısında eriyor! 2,5 yılın dibini gördü",
-  "link": "https://www.sozcu.com.tr/euro-dolar-karsisinda-eriyor-25-yilin-dibini-gordu-p364728",
-  "source": "Sözcü",
-  "summary_tr": "Euro, ABD ekonomisindeki güçlü büyüme ve yükselen faiz beklentileriyle dolar karşısında 2,5 yılın en düşük seviyesine geriledi.",
-  "metric": "Euro/Dolar 2,5 yılın dibi -> yeni düşük seviye",
-  "lean": "neutral",
-  "score": 7,
-  "ts": "2026-09-30T06:01:19.395280+00:00",
-  "type": "news",
-  "cluster_id": "stf25a6aa09c"
- },
- {
-  "title": "ABD, Küba'ya yönelik yaptırımları sıkılaştırdı",
-  "link": "https://www.aa.com.tr/tr/ekonomi/abd-kubaya-yonelik-yaptirimlari-sikilastirdi/4073202",
-  "source": "Anadolu Ajansı",
-  "summary_tr": "ABD yönetimi, Küba'ya yönelik seyahat kısıtlamalarını ve finansal işlem yasaklarını genişleterek yaptırımları sıkılaştırdı.",
-  "metric": "",
-  "lean": "neutral",
-  "score": 7,
-  "ts": "2026-09-30T06:01:19.395280+00:00",
-  "type": "news",
-  "cluster_id": "st9960eee3a5"
  }
 ]
