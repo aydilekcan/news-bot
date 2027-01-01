@@ -29674,53 +29674,5 @@
   "ts": "2026-10-03T02:01:02.103181+00:00",
   "type": "news",
   "cluster_id": "st81ff72e4f6"
- },
- {
-  "title": "İsrail ordusunun Gazze'de bir binaya düzenlediği saldırıda 1'i çocuk 5 Filistinli öldü",
-  "link": "https://www.aa.com.tr/tr/dunya/israil-ordusunun-gazzede-bir-binaya-duzenledigi-saldirida-1i-cocuk-5-filistinli-oldu/4076659",
-  "source": "Anadolu Ajansı",
-  "summary_tr": "İsrail ordusu ateşkese rağmen Gazze'de bir binayı bombaladı, biri çocuk 5 Filistinli öldü.",
-  "metric": "",
-  "lean": "neutral",
-  "score": 8,
-  "ts": "2026-10-03T01:01:01.567157+00:00",
-  "type": "news",
-  "cluster_id": "st1652778dc5"
- },
- {
-  "title": "Bakanlık erişim engellerinde sorumluluğu Siber Güvenlik Başkanlığı’na bıraktı: Engel AYM’de çözüm bekliyor",
-  "link": "https://www.cumhuriyet.com.tr/turkiye/bakanlik-erisim-engellerinde-sorumlulugu-siber-guvenlik-baskanligi-na-birakti-engel-aym-de-cozum-bekliyor-2543178",
-  "source": "Cumhuriyet",
-  "summary_tr": "Ulaştırma Bakanı Uraloğlu, erişim engeli sorumluluğunu Siber Güvenlik Başkanlığı'na bıraktı; konu AYM'de çözüm bekliyor.",
-  "metric": "",
-  "lean": "left",
-  "score": 7,
-  "ts": "2026-10-03T01:01:01.567157+00:00",
-  "type": "news",
-  "cluster_id": "st06121c1efb"
- },
- {
-  "title": "TELE2 Haber yayınlarını sonlandırıyor: “RTÜK’ün istediği 2 milyon liralık lisans ücretini karşılayamıyoruz",
-  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRVlld0Jxak1aa1hEWk9XV0t6aTdVejEyN29sNlNVY29TUVc3LVFKYmpXMzN0TkcxZGNRNWlTLW9DYUZwMVlLeUlvZkxpSWhVYS1mQ2lIUHQ2T0JFZFZScmFwcXpUV0VVNmxua1JseE55ZnhCa2o1cTdKUm1EamVGdTRRMFZuczRXU1ZKeGhRWENMaTZiQkEzempYenhYZ1BnQlU2bW5LazVrSW1RNHZJS1B3T2FMVFk3YkNVSVBFT1RobWZqR2hTN3RzMFdjMXJlVHpHYXJ0Wng4YzlX?oc=5",
-  "source": "Medyascope",
-  "summary_tr": "Tele2 Haber, RTÜK'ün istediği 2 milyon liralık lisans ücretini karşılayamadığı için yayınlarını sonlandırıyor.",
-  "metric": "",
-  "lean": "left",
-  "score": 6,
-  "ts": "2026-10-03T01:01:01.567157+00:00",
-  "type": "news",
-  "cluster_id": "stdf08bf2fb0"
- },
- {
-  "title": "MHK Başkanı Gündoğdu tutuklama talebiyle mahkemeye sevk edildi",
-  "link": "https://www.bbc.com/turkce/articles/cm62kp4k28gro?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Türkçe",
-  "summary_tr": "MHK Başkanı Ferhat Gündoğdu, hakem soruşturması kapsamında tutuklama talebiyle mahkemeye sevk edildi.",
-  "metric": "",
-  "lean": "neutral",
-  "score": 7,
-  "ts": "2026-10-03T00:01:01.262339+00:00",
-  "type": "news",
-  "cluster_id": "st29bad6e230"
  }
 ]
